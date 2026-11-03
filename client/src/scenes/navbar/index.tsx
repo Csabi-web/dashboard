@@ -4,8 +4,8 @@ import PixIcon from "@mui/icons-material/Pix"
 import { Box, Typography, useTheme } from '@mui/material';
 import FlexBetween from '@/components/FlexBetween';
 
-type Props = {};
-const Navbar = (props: Props) => {
+//type Props = {};
+const Navbar = () => {
     const { palette } = useTheme();
     const [selected, setSelected] = useState("dashboard");
   return (
@@ -14,7 +14,7 @@ const Navbar = (props: Props) => {
     <FlexBetween gap="0.75rem">
      <PixIcon sx={{ fontSize: "28px" }} />
      <Typography variant='h4' fontSize="16px">
-        Business Intelligence Dashboard
+        Termékműszerfal 
      </Typography>
     </FlexBetween>
      {/* RIGHT SIDE */}
@@ -25,7 +25,7 @@ const Navbar = (props: Props) => {
             color: selected === "dashboard" ? "inherit" : palette.grey[700],
             textDecoration: "inherit"
         }}>
-        dashboard
+        Aktuális kimutatások
         </Link>
      </Box>
      <Box sx={{ "&:hover": { color: palette.primary[100]}}}>
@@ -34,7 +34,7 @@ const Navbar = (props: Props) => {
             color: selected === "predictions" ? "inherit" : palette.grey[700],
             textDecoration: "inherit"
         }}>
-        predictions
+        Jövőbeli előrejelzések
         </Link>
      </Box>
      </FlexBetween>
